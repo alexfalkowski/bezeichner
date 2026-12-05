@@ -1,5 +1,5 @@
 version: v2
-name: buf.build/afalkowski/bezeichner
+name: buf.build/lean-thoughts/bezeichner
 breaking:
   use:
     - FILE
