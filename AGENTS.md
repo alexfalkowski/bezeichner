@@ -67,7 +67,9 @@ make coverage     # HTML + func coverage reports
 
 Notes:
 - `main_test.go` is guarded by build tag `features` (`main_test.go:1-11`).
-- `make features` depends on `make build-test` (see `bin/build/make/_service.mak:107-109`).
+- `make features` depends on `make build-test`. Use the
+  [feature targets](docs/development.md#-tests-and-benchmarks) to run a CircleCI
+  feature group or focus on one transport.
 
 ### Lint / format / security
 
@@ -201,10 +203,11 @@ repository Make targets before trying ad hoc tool commands.
 
 ## CI notes (CircleCI)
 
-The primary CircleCI `build-service` job runs (see `.circleci/config.yml`):
-
-- `make dep`, `make lint`, `make proto-breaking`, `make proto-stale`, `make sec`
-- `make features`, `make benchmarks`, `make analyse`, `make coverage`, `make codecov-upload`
+[CircleCI](.circleci/config.yml) installs dependencies, lints, checks protobuf
+compatibility and generated output, scans the repository, and builds the test
+binary in `build-service`. The feature matrix and benchmark job run after
+that job. The coverage job waits for both, merges the feature groups' profiles,
+and uploads the report to Codecov.
 
 The workflow also runs Docker image validation on non-master branches:
 
