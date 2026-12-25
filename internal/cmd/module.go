@@ -5,7 +5,7 @@ import (
 	"github.com/alexfalkowski/bezeichner/v2/internal/config"
 	"github.com/alexfalkowski/bezeichner/v2/internal/generator"
 	"github.com/alexfalkowski/bezeichner/v2/internal/health"
-	"github.com/alexfalkowski/go-service/v3/module"
+	"github.com/alexfalkowski/go-service/v4/module"
 	"github.com/alexfalkowski/go-signal/v2"
 )
 

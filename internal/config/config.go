@@ -5,7 +5,7 @@ import (
 	"github.com/alexfalkowski/bezeichner/v2/internal/health"
 	"github.com/alexfalkowski/bezeichner/v2/internal/limits"
 	"github.com/alexfalkowski/bezeichner/v2/internal/mapper"
-	"github.com/alexfalkowski/go-service/v3/config"
+	"github.com/alexfalkowski/go-service/v4/config"
 )
 
 // Config for the service.
