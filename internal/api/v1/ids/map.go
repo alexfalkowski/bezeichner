@@ -3,8 +3,8 @@ package ids
 import (
 	v1 "github.com/alexfalkowski/bezeichner/v2/api/bezeichner/v1"
 	"github.com/alexfalkowski/bezeichner/v2/internal/api/ids"
-	"github.com/alexfalkowski/go-service/v3/context"
-	"github.com/alexfalkowski/go-service/v3/meta"
+	"github.com/alexfalkowski/go-service/v4/context"
+	"github.com/alexfalkowski/go-service/v4/meta"
 )
 
 // MapIdentifiers for identifiers.

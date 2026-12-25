@@ -1,6 +1,6 @@
 package ids
 
-import "github.com/alexfalkowski/go-service/v3/errors"
+import "github.com/alexfalkowski/go-service/v4/errors"
 
 // ErrInvalidArgument indicates the caller supplied an invalid request.
 //

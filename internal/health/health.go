@@ -4,8 +4,8 @@ import (
 	v1 "github.com/alexfalkowski/bezeichner/v2/api/bezeichner/v1"
 	"github.com/alexfalkowski/go-health/v2/checker"
 	"github.com/alexfalkowski/go-health/v2/server"
-	"github.com/alexfalkowski/go-service/v3/env"
-	"github.com/alexfalkowski/go-service/v3/health"
+	"github.com/alexfalkowski/go-service/v4/env"
+	"github.com/alexfalkowski/go-service/v4/health"
 	"github.com/alexfalkowski/go-signal/v2"
 )
 
